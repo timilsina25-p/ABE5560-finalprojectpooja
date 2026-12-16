@@ -17,8 +17,17 @@ The workflow:
 5. Automates **`Bioreactor_sizing.pyt`** (`SingleScenarioSizingTool`) across **5 woodchip media presets** (`Standard Woodchip`, `Unscreened`, `Screened`, `Shredded Woodchip`, `Arborist Ash`) and **3 Hydraulic Retention Times** (`4.0`, `8.0`, `12.0` hours) to size 4:1 (L:W) trenches verified against Darcy's Law, generating oriented rectangular map polygons and per-site CSV tables.
 
 ---
+## 2. AI USE
+Gemini was used mostly when writing the codes. At first to understand ACPF the toolbox script was uploaded to the Gemini and asked to tell process involved in using the ACPF toolbox. 
+Prompt used: "Help me understand how ACPF toolbox is used in siting the edge of field bioreactos"
 
-## 2. Repository Contents & Large Data (CyBox Link)
+After learning to use ACPF manually, automation was established to run the ACPF toolbox.
+The new **`Bioreactor_sizing.pyt`** tool was created by including the mathematical calculations required.
+
+AI was used for creating base for tool and refined overtime many time incorporating the values and steps that i wanted
+
+
+## 3. Repository Contents & Large Data (CyBox Link)
 Because the 1 m LiDAR DEM and ACPF V7 Pro toolbox exceed GitHub's 25 MB upload limit, large input datasets are hosted on ISU CyBox:
 **CyBox Data Link:** https://iastate.box.com/s/9087xw8pvgmd7vfmv21xm8hp3mz7sssc
 
