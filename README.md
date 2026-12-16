@@ -38,7 +38,8 @@ Timilsina_ACPF_Bioreactor_Project/
 │       └── DEM_p070801050404.tif           #          Pre-cut 1.0 m LiDAR DEM (NAD_1983_UTM_Zone_15N)
 
 ```
-There are other folders which contains following. If you want to cross check the results
+There are other folders which contains following. If you want to cross check the results.
+```text
 ├── Bioreactor_Sizing_CSVs/                 # [Cybox] Exported per-site sizing CSV tables (15 scenarios)
 ├── coderun                                 # [Cybox]  Trial Run of the code
 └── ACPF_Data/                              # [CyBox / Auto-generated] Output geodatabase directory
