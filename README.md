@@ -32,11 +32,14 @@ Timilsina_ACPF_Bioreactor_Project/
 ├── ACPF_Bioreactor_Siting_sizing_4.ipynb   # [GitHub] Main automated workflow notebook (Sections 0–5)
 ├── Bioreactor_sizing.pyt                   # [GitHub] Custom Denitrifying Bioreactor Sizing Python Toolbox
 ├── README.md                               # [GitHub] Documentation, run order, arguments & AI log
-├── Bioreactor_Sizing_CSVs/                 # [GitHub] Exported per-site sizing CSV tables (15 scenarios)
-├── coderun                                 # [Cybox]  Trial Run of the code
 ├── ACPF_V7_Pro_032026/                     # [CyBox]  ACPF V7 Pro .atbx toolbox, helper scripts & CDL .dbf
 ├── Input_DEM/                              # [CyBox]  Local input LiDAR DEM directory
 │   └── Timilsina_drgelder/
 │       └── DEM_p070801050404.tif           #          Pre-cut 1.0 m LiDAR DEM (NAD_1983_UTM_Zone_15N)
+
+```
+There are other folders which contains following. If you want to cross check the results
+├── Bioreactor_Sizing_CSVs/                 # [Cybox] Exported per-site sizing CSV tables (15 scenarios)
+├── coderun                                 # [Cybox]  Trial Run of the code
 └── ACPF_Data/                              # [CyBox / Auto-generated] Output geodatabase directory
     └── acpf070801050404.gdb
